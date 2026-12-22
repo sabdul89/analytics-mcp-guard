@@ -22,4 +22,4 @@ def check_freshness(
         return "too_early"
     if arrived_count < typical_count * min_count_ratio:
         return "low_count"
-    return "ready"  # your code here
+    return "ready"
