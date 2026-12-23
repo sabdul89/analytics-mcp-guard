@@ -46,3 +46,15 @@ def test_ready_at_exactly_the_line():
         ref=ref,
     )
     assert result == "ready"
+
+
+def test_ready_when_count_is_normal_for_this_hour():
+    result = check_freshness(
+        target_day=date(2026, 12, 21),
+        as_of=datetime(2026, 12, 22, 9, tzinfo=UTC),  # Tuesday 9 am
+        arrived_count=650,
+        typical_count=1000,
+        ref={8: 0.65},
+        min_share=0.65,
+    )
+    assert result == "ready"

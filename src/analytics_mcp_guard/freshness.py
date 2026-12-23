@@ -20,6 +20,6 @@ def check_freshness(
 
     if expected_share < min_share:
         return "too_early"
-    if arrived_count < typical_count * min_count_ratio:
+    if arrived_count < typical_count * expected_share * min_count_ratio:
         return "low_count"
     return "ready"
