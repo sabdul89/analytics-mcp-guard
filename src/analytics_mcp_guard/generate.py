@@ -8,7 +8,7 @@ def generate_events(day: date, n_users: int, seed: int) -> list[dict]:
     """
 
     rng = random.Random(seed)
-    midnight = datetime.combine(day + timedelta(seconds=0), time.min, tzinfo=UTC)
+    midnight = datetime.combine(day , time.min, tzinfo=UTC)
 
     events = []
 
