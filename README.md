@@ -2,7 +2,7 @@
 
 An analytics agent that has to prove the data is healthy before it is allowed to blame the users.
 
-> **Status: early development.** Only the freshness check exists today. The rest is on the roadmap below.
+> **Status: early development.** The freshness check, its command line, CI and a basic funnel event generator exist today. The rest is on the roadmap below.
 
 ## The problem
 
@@ -102,7 +102,7 @@ tests/
 - [x] Freshness check
 - [x] Command-line interface
 - [x] Continuous integration
-- [ ] Synthetic data with late events and one real dip
+- [] Synthetic data with late events and one real dip
 - [ ] DuckDB, reference table from history, cohort comparison
 - [ ] MCP server with caller roles
 - [ ] Health gate
