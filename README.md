@@ -102,7 +102,7 @@ tests/
 - [x] Freshness check
 - [x] Command-line interface
 - [x] Continuous integration
-- [] Synthetic data with late events and one real dip
+- [ ] Synthetic data with late events and one real dip
 - [ ] DuckDB, reference table from history, cohort comparison
 - [ ] MCP server with caller roles
 - [ ] Health gate
