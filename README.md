@@ -100,8 +100,8 @@ tests/
 
 - [x] Package setup, linting and tests
 - [x] Freshness check
-- [ ] Command-line interface
-- [ ] Continuous integration
+- [x] Command-line interface
+- [x] Continuous integration
 - [ ] Synthetic data with late events and one real dip
 - [ ] DuckDB, reference table from history, cohort comparison
 - [ ] MCP server with caller roles
