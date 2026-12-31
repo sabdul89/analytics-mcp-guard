@@ -1,7 +1,7 @@
 import random
 from datetime import UTC, date, datetime, time, timedelta
 
-NEXT_STEPS = [ 
+NEXT_STEPS = [
     ("signup", 0.60),
     ("identity_verified", 0.80),
     ("return_started", 0.70),
